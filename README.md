@@ -1,5 +1,7 @@
 # Self-Hosted Open-Model Coding Cost Router
 
+[![CI](https://github.com/nazaa-arch/open-model-coding-cost-router/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/open-model-coding-cost-router/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Router prompt coding **BYOM (Bring Your Own Model)** berbasis Python stdlib-only (tanpa dependensi pip eksternal) yang mengarahkan tugas rutin (*boilerplate*, *docstring*, *unit test*) ke model *open-weight* self-hosted dan tugas kompleks (*architecture*, *security*, *concurrency*, *multi-file*) ke API model *frontier*, lengkap dengan analitik penghematan biaya dan HTTP gateway.
 
 ## Fitur Utama / Key Features
